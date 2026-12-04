@@ -8,7 +8,7 @@ import sys
 
 # Nome e versão do programa
 #============================
-nome_prog = "checa_hash"
+nome_prog = "hash_check"
 ver = "1.0"
 
 # Tamanho do bloco para leitura de arquivos
