@@ -51,12 +51,12 @@ python3 hash_check.py -a sha256 -f arq1.zip arq2.zip -u -g hashes.sha256
 
 ### Para que você vai usar na prática
 
-    Conferir se um arquivo baixado veio íntegro: ao baixar uma ISO de sistema, um arquivo .zip ou um instalador, você gera o sha256 do arquivo no seu computador e compara com o código que o site divulgou. Se mudar um único caractere ou bit, o hash muda na hora — indicando download incompleto, corrompido ou adulterado.
+Conferir se um arquivo baixado veio íntegro: ao baixar uma ISO de sistema, um arquivo .zip ou um instalador, você gera o sha256 do arquivo no seu computador e compara com o código que o site divulgou. Se mudar um único caractere ou bit, o hash muda na hora — indicando download incompleto, corrompido ou adulterado.
 
-    Comparar dois arquivos sem abrir ou ler tudo na mão: se você tem dois arquivos parecidos ou cópias em pastas diferentes, calcular o hash mostra rápido se o conteúdo interno é idêntico ou se houve alguma alteração.
+Comparar dois arquivos sem abrir ou ler tudo na mão: se você tem dois arquivos parecidos ou cópias em pastas diferentes, calcular o hash mostra rápido se o conteúdo interno é idêntico ou se houve alguma alteração.
 
-    Criar uma "impressão digital" de arquivos ou backups: você pode gerar uma lista de hashes de arquivos importantes hoje e guardar esse registro. Depois de um tempo, ou após copiar para outro disco, você calcula de novo para saber se algum arquivo mudou sem você perceber.
+Criar uma "impressão digital" de arquivos ou backups: você pode gerar uma lista de hashes de arquivos importantes hoje e guardar esse registro. Depois de um tempo, ou após copiar para outro disco, você calcula de novo para saber se algum arquivo mudou sem você perceber.
 
-    Apoio a outros scripts seus: um script de automação, limpeza ou backup pode rodar esse verificador para conferir se um arquivo está intacto antes de mover, compactar ou substituir algo.
+Apoio a outros scripts seus: um script de automação, limpeza ou backup pode rodar esse verificador para conferir se um arquivo está intacto antes de mover, compactar ou substituir algo.
 
-    Na prática, é uma ferramenta simples de conferência de integridade — ela não modifica o arquivo original, apenas lê o conteúdo e entrega um código único que prova se aquele arquivo continua exatamente igual.
+Na prática, é uma ferramenta simples de conferência de integridade — ela não modifica o arquivo original, apenas lê o conteúdo e entrega um código único que prova se aquele arquivo continua exatamente igual.
