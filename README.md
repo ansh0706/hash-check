@@ -8,10 +8,10 @@ Funciona em Linux, macOS e Windows.
 
 Não requer dependências externas — usa apenas módulos nativos do Python (`argparse`, `hashlib`, `os`, `sys`).
 
-Execute o script diretamente:
+Verifique se o script executa no seu ambiente:
 
 ```bash
-python3 hash_check.py -a sha256 -f arquivo.iso
+python3 hash_check.py -v
 
 ```
 
