@@ -1,4 +1,4 @@
-# checa-hash
+# hash-check
 
 Ferramenta de linha de comando em Python para calcular e verificar hashes de um ou mais arquivos usando os algoritmos suportados pelo `hashlib`, com opção de exportar os resultados para arquivo.
 
