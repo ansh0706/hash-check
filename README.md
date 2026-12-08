@@ -41,8 +41,8 @@ python3 hash_check.py -a sha256 -f arq1.zip arq2.zip -u -g hashes.sha256
 
 ## Para que você vai usar na prática
 
-Serve para conferir a integridade de arquivos sem alterar o original. Apenas lê o conteúdo e entrega um código único que prova se o arquivo continua igual.
+Serve para calcular hashes de arquivos sem alterar o original. Apenas lê o conteúdo e gera um identificador para verificar sua integridade.
 
-Você usa para conferir downloads, como ISOs, `.zip` ou instaladores, comparando o hash com o código divulgado. Se mudar um único bit, o hash muda e mostra que o arquivo veio incompleto, corrompido ou adulterado.
+Você usa para conferir downloads, como ISOs, `.zip` ou instaladores, comparando o hash com o código divulgado. Se houver diferença, o arquivo pode estar incompleto, corrompido ou adulterado.
 
-Também serve para comparar dois arquivos ou cópias em pastas diferentes sem ler tudo na mão, criar uma lista de hashes de referência para checar backups depois ou após copiar para outro disco, e apoiar outros scripts para validar arquivos antes de mover, compactar ou substituir.
+Também permite gerar e salvar listas de hashes de referência para consultas futuras e registros de integridade dos arquivos.
