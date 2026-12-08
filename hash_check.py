@@ -7,7 +7,7 @@ import os
 import sys
 
 # Nome e versão do programa
-#============================
+#==========================
 nome_prog = "hash_check"
 ver = "1.0"
 
@@ -15,9 +15,8 @@ ver = "1.0"
 #==========================================
 tam_bloco = 65536
 
-
 # Calcula o hash de um arquivo no algoritmo escolhido
-#===================================================
+#====================================================
 def calc_hash(arq, algo_nome, maiusc):
 	if not os.path.isfile(arq):
 		print(f"[{nome_prog}] Erro: arquivo '{arq}' não encontrado.")
@@ -38,9 +37,8 @@ def calc_hash(arq, algo_nome, maiusc):
 		print(f"[{nome_prog}] Erro ao ler '{arq}': {e}")
 		return None
 
-
 # Salva a linha de hash e nome do arquivo no destino
-#====================================================
+#===================================================
 def salvar_hash(arq_saida, hash_val, arq_alvo):
 	try:
 		with open(arq_saida, "a", encoding="utf-8") as f:
@@ -76,6 +74,7 @@ def main():
 			if args.generate:
 				salvar_hash(args.generate, res, arq)
 
-
+# Inicializando Programa
+# ======================
 if __name__ == "__main__":
 	main()
